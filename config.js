@@ -52,18 +52,27 @@ const config = {
     // Bot Identity
     BOT_NAME: '𝙌𝙐𝙀𝙀𝙉-𝗠𝗗',
     OWNER_NAME: '𝙌𝙐𝙀𝙀𝙉🦋',
-    OWNER_NUMBER: '923147385565',
-    DEV: '923147385565',
+    OWNER_NUMBER: '923286823231',  // ✅ Updated (aapka diya hua +92 328 6823231)
+    DEV: '923286823231',            // ✅ Updated
     IK_IMAGE_PATH: './lib/queenmd.jpg',
     BOT_IMAGE: 'https://files.catbox.moe/33a8lk.jpg',
     CONNECT_MSG_IMAGE: 'https://files.catbox.moe/33a8lk.jpg',
-    NEWSLETTER_JID: '120363431481085222@newsletter',
+    NEWSLETTER_JID: '120363431481085222@newsletter',  // ✅ Updated (aapki di hui JID)
     NEWSLETTER_NAME: '𝙌𝙐𝙀𝙀𝙉-𝗠𝗗',
       
     // System Configuration
     MAX_RETRIES: 3,
     OTP_EXPIRY: 300000,
-    SUDO: ["43233795166283@lid", "178662821380156@lid", "923027137877@s.whatsapp.net", "923221540695@s.whatsapp.net", "923147385565@s.whatsapp.net", "923035277944@s.whatsapp.net", "923259158117@s.whatsapp.net", "923437385525@s.whatsapp.net"],
+    SUDO: [
+        "923286823231@s.whatsapp.net", // ✅ Naya owner number added
+        "43233795166283@lid",
+        "178662821380156@lid",
+        "923027137877@s.whatsapp.net",
+        "923221540695@s.whatsapp.net",
+        "923035277944@s.whatsapp.net",
+        "923259158117@s.whatsapp.net",
+        "923437385525@s.whatsapp.net"
+    ],
     
     // Default Settings Template
     DEFAULT_SETTINGS: {
@@ -95,8 +104,8 @@ const config = {
         
         VERSION: '7.0.0 Bᴇᴛᴀ',
         OWNER_NAME: '𝙌𝙐𝙀𝙀𝙉🦋',
-        OWNER_NUMBER: '923147385565',
-        DEV: '923147385565',
+        OWNER_NUMBER: '923286823231', // ✅ Updated
+        DEV: '923286823231',           // ✅ Updated
         DESCRIPTION: '*© ᴘᴏᴡᴇʀᴇᴅ ʙʏ 𝙌𝙐𝙀𝙀𝙉🦋*',
         STICKER_NAME: '𝙌𝙐𝙀𝙀𝙉🦋🫠❤️‍🩹',
         MODE: 'public',
@@ -104,13 +113,22 @@ const config = {
         BOT_NAME: '𝙌𝙐𝙀𝙀𝙉-𝗠𝗗',
         BOT_IMAGE: 'https://files.catbox.moe/33a8lk.jpg',
         CONNECT_MSG_IMAGE: 'https://files.catbox.moe/33a8lk.jpg',
-        NEWSLETTER_JID: '120363431481085222@newsletter',
+        NEWSLETTER_JID: '120363431481085222@newsletter', // ✅ Updated
         NEWSLETTER_NAME: '𝙌𝙐𝙀𝙀𝙉-𝗠𝗗',
         AUTO_LIKE_EMOJI: ['❤️', '🔥', '👑', '🖤', '😍', '💎'],
         REACT_EMOJIS: ['🌈', '🕊️', '🌚', '🦢', '🎀', '💗', '🌺', '🌝', '🦋', '💐', '👀', '🍂', '🫶', '🤌', '💕', '🫠', '🫀', '🫰', '🪽', '🪐', '🍓', '💍', '🌷'],
         STATUS_REACT_EMOJIS: ['💗', '🎀', '🫶🏻', '🌚', '💐', '🦋'],
       
-        SUDO: ["43233795166283@lid", "178662821380156@lid", "923027137877@s.whatsapp.net", "923221540695@s.whatsapp.net", "923147385565@s.whatsapp.net", "923035277944@s.whatsapp.net", "923259158117@s.whatsapp.net", "923437385525@s.whatsapp.net"]
+        SUDO: [
+            "923286823231@s.whatsapp.net", // ✅ Naya owner number
+            "43233795166283@lid",
+            "178662821380156@lid",
+            "923027137877@s.whatsapp.net",
+            "923221540695@s.whatsapp.net",
+            "923035277944@s.whatsapp.net",
+            "923259158117@s.whatsapp.net",
+            "923437385525@s.whatsapp.net"
+        ]
     }
 };
 
